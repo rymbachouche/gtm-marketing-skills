@@ -1,0 +1,12 @@
+{
+  "name": "rymbachouche",
+  "owner": { "name": "Rym Bachouche", "url": "https://github.com/rymbachouche" },
+  "description": "Go-to-market and marketing skills for founders and marketing teams of one",
+  "plugins": [
+    {
+      "name": "gtm-marketing-skills",
+      "source": "./",
+      "description": "17 skills that take a launch from the goal to the results, and share one folder about your business"
+    }
+  ]
+}
