@@ -1,7 +1,7 @@
 {
   "name": "gtm-marketing-skills",
   "description": "Launch skills for founders and marketing teams of one: goal, customer, message, page and post, checks, launch day, and what you learned.",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "author": { "name": "Rym Bachouche", "url": "https://github.com/rymbachouche" },
   "skills": "./skills"
 }

@@ -11,6 +11,8 @@ description: "Use this on 'write the launch page', 'write the launch post', 'mak
 
 - Read the shared files in the person's `marketing/` folder, if it exists: `launch.md`, the business, the approved
   facts, the brand rules, past decisions and lessons. All these skills share it, so nobody explains twice
+- `about-me.md` says who they are and what they can judge. You prepare what they can judge, and they check it. What
+  they can't, you mark "needs an expert". No such file? Do the job, then offer `get-to-know-me` once
 - No `launch.md`? Ask what you need for this job, then go on. `launch-plan` creates it. It needs a buyer, a message, a first step, the
   language the buyer reads, and the place where the page will live. Without them, ask, and save the
   answers in `launch.md`. No website? Offer a
@@ -31,7 +33,7 @@ description: "Use this on 'write the launch page', 'write the launch post', 'mak
 - They work alone? They are the owner and the approver. Skip what only makes sense for a team
 
 **Read only if this job needs it:** `marketing/audiences/<name>.md` (who the buyer is, their words, who decides)
-**Leaves:** `marketing/page.md`, for most of the other skills · `marketing/post.md`, for `message-check`, `claim-check`, `fact-change`, `expert-review`, `launch-day`
+**Leaves:** `marketing/page.md`, for most of the other skills · `marketing/post.md`, for most of the other skills
 **Two files disagree?** The newest yes wins: look at the dates and `decisions.md`. Say which file is now out of date, and correct it there once they say yes.
 
 ## A short look first, 10 minutes

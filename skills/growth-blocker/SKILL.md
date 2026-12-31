@@ -1,6 +1,6 @@
 ---
 name: growth-blocker
-description: "Use when growth is slow and nobody knows why, or a founder says 'we need more sales', 'where do I start with marketing', 'what is blocking us', 'get to know my business'. Up to 10 questions, 3 at a time, then a first read of what is blocking growth and one first step."
+description: "Use when growth is slow and nobody knows why, or a founder says 'we need more sales', 'where do I start with marketing', 'what is blocking us'. Up to 10 questions, 3 at a time, then a first read of what is blocking growth and one first step."
 ---
 
 # What is blocking growth?
@@ -13,6 +13,8 @@ Say first: "Up to 10 questions, 3 at a time, about 5 minutes a set. Stop after a
 
 - Read the shared files in the person's `marketing/` folder, if it exists: the business, the approved facts, who
   approves, the brand rules, past decisions. All these skills share it, so nobody explains the business twice
+- `about-me.md` says who they are and what they can judge. You prepare what they can judge, and they check it. What
+  they can't, you mark "needs an expert". No such file? Do the job, then offer `get-to-know-me` once
 - A file is missing? Copy only that file from this skill's `templates/`, never over an existing one, then ask the questions below
 - If `marketing/launch.md` exists, read it first. When your part is done, mark it in the table there, if it
   has a row for you, and say which step is next
@@ -31,7 +33,7 @@ Say first: "Up to 10 questions, 3 at a time, about 5 minutes a set. Stop after a
   they say yes
 - They work alone? They are the owner and the approver. Skip what only makes sense for a team
 
-Skip a question their message already answers. If they described their problem, give a first read at once, say how
+Skip a question their message, `about-me.md` or `business.md` already answers. If they described their problem, give a first read at once, say how
 sure you are, then ask the next questions.
 
 - **A website?** Read it and propose answers to 1, 5 and 6. They correct you. It shows what they claim, not
@@ -41,7 +43,7 @@ sure you are, then ask the next questions.
 - They say they don't know what blocks them? Skip question 3 and ask 9 instead
 
 **Read only if this job needs it:** nothing more than the files above
-**Leaves:** its lines in `business.md`, `lessons.md`, for every skill
+**Leaves:** its lines in `about-me.md`, `business.md`, `lessons.md`, for every skill
 **Two files disagree?** The newest yes wins: look at the dates and `decisions.md`. Say which file is now out of date, and correct it there once they say yes.
 
 ## Set 1: the business, quickly
@@ -89,22 +91,21 @@ sure you are, then ask the next questions.
 
 ## The file
 
+`marketing/business.md`. Keep the template's headings and every line already there. Add only what is new:
+
 ```markdown
-# My business
-- **What we do:** ... · **Who buys:** ... · **Three challenges:** ...
-- **Instead of us, they use:** ... · **Price:** ... · **Where, which language:** ...
-- **12-month goal:** ... · **Time / budget:** ... · **Tried so far:** ...
+- **Three challenges:** ...
+- **Instead of us, they use, and what annoys them:** ...
+- **12-month goal:** ...
 ## Main constraint
 <X, not Y, because ...>
-## How I work
-...
 ## Next step
-<one line, with its "done =". Updated after every task>
+<one line, with its "done =">
 ## Still unknown
 (ask one at a time later)
-## Parked ideas
-(one line each)
 ```
+
+Question 10 goes in `marketing/about-me.md`.
 
 ## Rules
 

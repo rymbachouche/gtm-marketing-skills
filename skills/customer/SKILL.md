@@ -12,6 +12,8 @@ others, it is not a choice yet.
 
 - Read the shared files in the person's `marketing/` folder, if it exists: `launch.md`, the business, the approved
   facts, the brand rules, past decisions and lessons. All these skills share it, so nobody explains twice
+- `about-me.md` says who they are and what they can judge. You prepare what they can judge, and they check it. What
+  they can't, you mark "needs an expert". No such file? Do the job, then offer `get-to-know-me` once
 - No `launch.md`? Ask what you need for this job, then go on. `launch-plan` creates it
 - About their business, use only what is in `marketing/` or what the person gave you. About anything outside it, use
   public pages you opened yourself, with the link and the date. Never invent a number, a customer or a quote. Nor something
@@ -48,8 +50,8 @@ others, it is not a choice yet.
    what they are afraid of when they buy. Use signs you can see before you talk to them: "opened a second shop this
    year", not "ambitious". Add one line on who looks right but is not
 5. **Attack it.** Give the best reason the choice is wrong. Ask them to answer. If their answer is weak, change the choice
-6. **Ten real names.** They list ten who fit, people or companies. The names stay in the chat or in their own list.
-   Only the count goes into `marketing/`. Fewer than ten? Find out why:
+6. **Ten real names.** They list ten who fit, people or companies, in their own list, outside the chat, and tell you only
+   how many. Only the count goes into `marketing/`. Fewer than ten? Find out why:
    - The description is vague: nobody could tell who fits. Go back to step 4
    - They exist, and this person does not know them: name one place to find them, or one person who can introduce them
    - There are few of them: a problem only if the goal needs more

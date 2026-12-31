@@ -15,6 +15,8 @@ approves the launch.** Four must-haves can stop it, and a person decides.
 
 - Read the shared files in the person's `marketing/` folder, if it exists: the business, the approved facts, who
   approves, the brand rules, past decisions. All these skills share it, so nobody explains the business twice
+- `about-me.md` says who they are and what they can judge. You prepare what they can judge, and they check it. What
+  they can't, you mark "needs an expert". No such file? Do the job, then offer `get-to-know-me` once
 - A file is missing? Ask what you need for this job, then go on. `growth-blocker` fills it properly
 - If `marketing/launch.md` exists, read it first. When your part is done, mark it in the table there, if it
   has a row for you, and say which step is next

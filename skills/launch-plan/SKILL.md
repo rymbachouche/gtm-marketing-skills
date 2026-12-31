@@ -11,6 +11,8 @@ description: "Use this on 'we are launching X', 'plan the launch', 'where are we
 
 - Read the shared files in the person's `marketing/` folder, if it exists: `launch.md`, the business, the approved
   facts, the brand rules, past decisions and lessons. All these skills share it, so nobody explains twice
+- `about-me.md` says who they are and what they can judge. You prepare what they can judge, and they check it. What
+  they can't, you mark "needs an expert". No such file? Do the job, then offer `get-to-know-me` once
 - No `launch.md`? Copy it from `templates/` in this skill's folder, never over an existing one. If it holds another launch, ask first, then move that one to `marketing/past-launches/`
 - About their business, use only what is in `marketing/` or what the person gave you. About anything outside it, use
   public pages you opened yourself, with the link and the date. Never invent a number, a customer or a quote. Nor something
@@ -27,7 +29,7 @@ description: "Use this on 'we are launching X', 'plan the launch', 'where are we
   they say yes
 - They work alone? They are the owner and the approver. Skip what only makes sense for a team
 
-**Read only if this job needs it:** `marketing/audiences/<name>.md` (who the buyer is, their words, who decides) · `marketing/page.md` (the page)
+**Read only if this job needs it:** `marketing/handover.md` (where the last chat stopped, and the next step) · `marketing/audiences/<name>.md` (who the buyer is, their words, who decides) · `marketing/page.md` (the page)
 **Leaves:** its lines in `launch.md`, `facts.csv`, `decisions.md`, for every skill
 **Two files disagree?** The newest yes wins: look at the dates and `decisions.md`. Say which file is now out of date, and correct it there once they say yes.
 

@@ -6,7 +6,7 @@ Change the table, never the lines in a SKILL.md. Then run: python3 scripts/sync_
 import re
 
 # Every skill already reads these: "Before you start" says so.
-COMMON = ["launch.md", "business.md", "facts.csv", "brand-rules.md", "decisions.md", "lessons.md", "team.md"]
+COMMON = ["about-me.md", "launch.md", "business.md", "facts.csv", "brand-rules.md", "decisions.md", "lessons.md", "team.md"]
 
 # Every other file, and what the next skill finds in it.
 FILES = {
@@ -14,6 +14,7 @@ FILES = {
     "page.md": "the page",
     "post.md": "the post",
     "launch-day.md": "what was planned for the day",
+    "handover.md": "where the last chat stopped, and the next step",
     "plan.md": "who does which job",
     "ai-roadmap.md": "which AI ideas go first",
     "ai-impact/<year-month>.md": "what AI changed that month",
@@ -21,7 +22,8 @@ FILES = {
 
 # skill: (reads, leaves)
 LINKS = {
-    "growth-blocker": ("", "business.md lessons.md"),
+    "get-to-know-me": ("", "about-me.md business.md brand-rules.md team.md"),
+    "growth-blocker": ("", "about-me.md business.md lessons.md"),
     "goal-maths": ("", "business.md launch.md decisions.md"),
     "marketing-setup": ("ai-roadmap.md", "plan.md business.md"),
     "go-abroad": ("audiences/<name>.md", "audiences/<name>.md business.md"),
@@ -32,11 +34,15 @@ LINKS = {
     "fact-change": ("page.md post.md", ""),
     "make": ("audiences/<name>.md", "page.md post.md"),
     "expert-review": ("page.md post.md", ""),
-    "launch-plan": ("audiences/<name>.md page.md", "launch.md facts.csv decisions.md"),
+    "launch-plan": ("handover.md audiences/<name>.md page.md", "launch.md facts.csv decisions.md"),
     "launch-day": ("page.md post.md", "launch-day.md"),
     "learn": ("audiences/<name>.md launch-day.md",
               "audiences/<name>.md lessons.md brand-rules.md decisions.md launch.md"),
     "coverage-brief": ("", ""),
+    "reply": ("page.md", "decisions.md"),
+    "critique": ("audiences/<name>.md page.md post.md", "brand-rules.md"),
+    "go-live": ("page.md", "decisions.md"),
+    "wrap-up": ("handover.md", "handover.md launch.md facts.csv brand-rules.md decisions.md lessons.md"),
     "ai-roadmap": ("plan.md ai-impact/<year-month>.md", "ai-roadmap.md"),
     "impact-report": ("ai-roadmap.md", "ai-impact/<year-month>.md"),
 }

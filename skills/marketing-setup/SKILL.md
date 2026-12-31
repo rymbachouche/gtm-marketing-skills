@@ -12,6 +12,8 @@ leave undone.
 
 - Read the shared files in the person's `marketing/` folder, if it exists: the business, the approved facts, who
   approves, the brand rules, past decisions. All these skills share it, so nobody explains the business twice
+- `about-me.md` says who they are and what they can judge. You prepare what they can judge, and they check it. What
+  they can't, you mark "needs an expert". No such file? Do the job, then offer `get-to-know-me` once
 - Do the plan first. After it, copy the missing files from this skill's `templates/`, never over an existing
   one, and fill them with the person. The jobs table they gave you stays where it is
 - If `marketing/launch.md` exists, read it first. When your part is done, mark it in the table there, if it
@@ -41,8 +43,8 @@ leave undone.
 `jobs.csv` with: job, needed_now, only_you, can_check (yes or no), hours_week, and
 new_country_hours (the extra hours each week, for good, not only at launch) if a country is being added. The hours one person has each week.
 
-No file? Ask three questions: what do you sell and where, who does marketing today and for how many
-hours a week, what must work in the next 90 days. Propose the table, and let them correct it before you plan. Save what
+No file? Take what they sell, who does the work, the hours and the 90-day goal from `about-me.md` and `business.md`. Ask only what
+is missing, three questions at most. Propose the table, and let them correct it before you plan. Save what
 they sell and where in `marketing/business.md`, keeping what is there.
 
 | Question | Yes when |

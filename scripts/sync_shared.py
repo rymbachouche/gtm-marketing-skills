@@ -12,8 +12,9 @@ import links
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 FACTS = ["team.md", "facts.csv", "brand-rules.md", "decisions.md"]
 NEEDS = {
+    "get-to-know-me": {"templates": ["about-me.md", "business.md", "brand-rules.md", "team.md"]},
     "customer": {"templates": ["audience.md"]},
-    "growth-blocker": {"templates": ["business.md", "decisions.md", "lessons.md"]},
+    "growth-blocker": {"templates": ["about-me.md", "business.md", "decisions.md", "lessons.md"]},
     "launch-plan": {"templates": ["launch.md", "facts.csv", "decisions.md"]},
     "learn": {"templates": ["brand-rules.md", "lessons.md", "decisions.md", "facts.csv"]},
     "marketing-setup": {"desk": True, "templates": FACTS + ["jobs.csv"]},

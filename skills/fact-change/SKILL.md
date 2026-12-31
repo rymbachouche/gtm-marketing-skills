@@ -13,6 +13,8 @@ are wrong from the ones that only look wrong, and lists the places you must chec
 
 - Read the shared files in the person's `marketing/` folder, if it exists: the business, the approved facts, who
   approves, the brand rules, past decisions. All these skills share it, so nobody explains the business twice
+- `about-me.md` says who they are and what they can judge. You prepare what they can judge, and they check it. What
+  they can't, you mark "needs an expert". No such file? Do the job, then offer `get-to-know-me` once
 - A file is missing? Ask what you need for this job, then go on. `marketing-setup` fills it properly
 - About their business, use only what is in `marketing/` or what the person gave you. About anything outside it, use
   public pages you opened yourself, with the link and the date. Never invent a number, a customer or a quote. Nor something

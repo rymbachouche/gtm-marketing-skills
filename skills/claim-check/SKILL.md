@@ -13,6 +13,8 @@ it is the job of `message-check`.
 
 - Read the shared files in the person's `marketing/` folder, if it exists: the business, the approved facts, who
   approves, the brand rules, past decisions. All these skills share it, so nobody explains the business twice
+- `about-me.md` says who they are and what they can judge. You prepare what they can judge, and they check it. What
+  they can't, you mark "needs an expert". No such file? Do the job, then offer `get-to-know-me` once
 - A file is missing? Copy it from `templates/` in this skill's folder, and fill it with the person. In
   `facts.csv`, separate `numbers` with semicolons (`40;3`) and give every fact a `valid_until` date
   (2027-12-31). Never approve a fact from the draft itself
@@ -76,7 +78,7 @@ Check the one text they asked about. Several could fit? Ask which.
 - **FAIL:** a claim has no approved source or says more than its source, a fact is out of date, a "never say" line
   is broken once the words are read in their sentence (words can be forbidden beside one number and fine elsewhere), or a person is quoted or could be recognised without having agreed
 - **Approved, but not yet in `facts.csv`:** not a fail. Say the list must be corrected before the text goes out
-- **PASS, WAITING FOR APPROVAL:** none of those. The check never approves; the named person does
+- **PASS, WAITING FOR APPROVAL:** none of those. The check never approves. The person named in `team.md` does
 
 A fact about the outside world needs a public page you opened, with the link and the date. The approver still
 says yes to it.
